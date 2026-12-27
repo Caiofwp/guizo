@@ -1,3 +1,4 @@
+<!-- Modified by the Guizo project: pull request 319, by qiqing-77. -->
 # A Verified Compiler in Rattle
 
 This example is a compiler from a small expression language to x86 Linux executables, written in Rattle and proven correct against our formal model of x86 processors. It is the Rattle counterpart of the verified compiler written in Lean that we release with the x86 model ([`x86-demo`](../../../x86-model/x86-demo)): both compile the same language and prove the same property of the generated executable. The language consists of arithmetic and bitwise operations over 64-bit integers, and the generated executable computes the value of the expression and prints it. While the compiler itself is small, it demonstrates the main pieces of a full functional correctness proof in Rattle: stating a theorem as a contract, connecting Rattle code to AnTT definitions, and decomposing the proof along the structure of the program.

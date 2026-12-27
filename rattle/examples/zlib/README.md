@@ -1,3 +1,4 @@
+<!-- Modified by the Guizo project: pull request 319, by qiqing-77. -->
 # A Verified zlib in Rattle
 
 This example performs the [lean-zip experiment](https://leodemoura.github.io/static/etaps2026/#/1) in Rattle, implementing a compressor and decompressor for the `zlib` format (RFC 1950 and 1951) and proving them correct down to the x86 executable. The goal is not to release a better `zlib`, but to show that Rattle can enable verification of an implementation against a small specification, as well as that the implementation can be aggressively optimized to achieve high performance. We provide three implementations of the compressor and decompressor that all prove the same theorem: a translation of lean-zip's algorithm, a faster algorithm, and the faster algorithm with hand-written, inline AVX-512 assembly.

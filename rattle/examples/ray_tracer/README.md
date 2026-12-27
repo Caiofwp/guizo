@@ -1,3 +1,4 @@
+<!-- Modified by the Guizo project: pull request 319, by qiqing-77. -->
 # A Verified Ray Tracer
 
 This example application is a ray-tracer written in Rattle and proven correct against a specification that describes the rendering equation over the real numbers. The goal is not to release a production renderer, but to show that Rattle can both verify floating-point code against a small specification and achieve a high performance implementation that is also verified. We provide two implementations: a direct translation of the specification, and a fast one that uses SIMD, a bounding volume hierarchy (BVH) and threads. The performance of the fast one is in the ballpark of Intel's [Embree](https://www.embree.org). To build and try the renderer, run the below code to generate the visualization, which took around 2 minutes on a 12-core Intel Ice Lake Xeon processor.
